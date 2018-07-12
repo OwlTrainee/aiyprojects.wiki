@@ -2,7 +2,7 @@
 * https://console.cloud.google.com
 * https://aiyprojects.withgoogle.com/voice-v1/
 * https://github.com/google/aiyprojects-raspbian
-*: git clone https://github.com/google/aiyprojects-raspbian.git AIY-projects-python
+  git clone https://github.com/google/aiyprojects-raspbian.git AIY-projects-python
 
 # useful commands
 ## general
