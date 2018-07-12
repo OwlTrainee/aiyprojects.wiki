@@ -17,6 +17,6 @@
 ## enable the audio card
 * add the two lines into /boot/config for enabling the voicehat audio card
 ```dtoverlay=i2s-mmap
-dtoverlay=googlevoicehat-soundcard```
+```dtoverlay=googlevoicehat-soundcard
 
 
